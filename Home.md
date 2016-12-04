@@ -18,7 +18,7 @@ It is a spaceship that shoots a group of Aliens slowly moving towards it. The Al
 * Points and storage of high scores (DNF)
 * Defensive blocks including partial destruction (DNF)
 * UFO for bonus points (DNF)
-* Aliens speed up as the move down the screen (Completed)
+* Aliens speed up as they move down the screen (Completed)
 * Aliens shoot back at the ship (DNF)
 
 ## How is it Implemented 
