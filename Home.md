@@ -34,6 +34,5 @@ We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA 
 ###Citations
 We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/ 
-
 We used this to learn about using the keyboard and the VGA.
 http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html 
