@@ -12,11 +12,12 @@ It is a spaceship that shoots a group of Aliens slowly moving towards it. The Al
 * Create movement of spaceship and aliens (Completed) 
 * Fire bullets and have them collide with the aliens (Completed)
 * Detect when the aliens reach the bottom (Completed)
-* Win state and lose state (Completed)
+
 
 #### Stretch Goals/Future Additions
 * Points and storage of high scores (DNF)
 * Defensive blocks including partial destruction (DNF)
+* Win state and lose state (Completed)
 * UFO for bonus points (DNF)
 * Aliens speed up as they move down the screen (Completed)
 * Aliens shoot back at the ship (DNF)
