@@ -4,17 +4,24 @@ Welcome to the Space-Invaders wiki!
 ### What is it?
 >Space Invaders is an arcade video game created by Tomohiro Nishikado and released in 1978. It was originally manufactured and sold by Taito in Japan, and was later licensed for production in the United States by the Midway division of Bally.
 
-It is a spaceship that shoots a group of Aliens slowly moving towards it. The Aliens progressively speed up and occasionally and randomly shoot back at the spaceship. The ship starts the game off with barriers protecting it, but they are destructible. There is a UFO that randomly flies across the top of the screen and if hit then the ship is awarded bonus points.
+It is a spaceship that shoots a group of Aliens slowly moving towards it. The Aliens progressively speed up and occasionally and randomly shoot back at the spaceship. The ship starts the game off with barriers protecting it, but they are destructible. There is a UFO that randomly flies across the top of the screen and if hit then the ship is awarded bonus points. It is an arcade style of game so it is pretty repetitive, but gets increasingly difficult and is about getting the high score.
 
 ### Project Goals
 * Understand and Implement VGA (Completed) 
 * Understand how to connect and receive and use PS/2 keyboard inputs (Completed) 
-* Create movement of spaceship and enemies (Completed) 
-* Fire bullets and 
-
+* Create movement of spaceship and aliens (Completed) 
+* Fire bullets and have them collide with the aliens (Completed)
+* Detect when the aliens reach the bottom (Completed)
+* Win state and lose state (Completed)
 #### Stretch Goals/Future Additions
+* Points and storage of high scores (DNF)
+* Defensive blocks including partial destruction (DNF)
+* UFO for bonus points (DNF)
+* Aliens speed up as the move down the screen (Completed)
+* Aliens shoot back at the ship (DNF)
 
 ### How is it Implemented 
+
 ### Problems
 We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA cable were new to us, and we had never worked with them before. Also creating interaction between two different objects was challenging.
 
@@ -26,3 +33,6 @@ We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA 
 ###Citations
 We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/ 
+
+We used this to learn about using the keyboard and the VGA.
+http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html 
