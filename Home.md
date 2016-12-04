@@ -32,8 +32,8 @@ We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA 
 
 * Another difficult task was creating the collision with the bullet and the aliens. Both the aliens and the bullet are moving at the same time, so we had to get very specific as to the dimensions and coordinates of when to detect a collision. The things we found from other teams was to general and did not properly work with our game, so we had to create new, more descriptive if statements.
 ###Citations
-We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
+* We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/ 
 
-We used this to learn about using the keyboard and the VGA.
+* We used this to learn about using the keyboard and the VGA.
 http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html 
