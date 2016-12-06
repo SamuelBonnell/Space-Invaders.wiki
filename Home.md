@@ -38,4 +38,7 @@ We used combinational and sequential code, multiple modules, verilog for the VGA
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/ 
 
 * We used this to learn about using the keyboard and the VGA.
-http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html 
+http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html
+
+* A description of the VGA and how it can be used to create a game and write images on the monitor.
+http://fpga4fun.com/PongGame.html  
