@@ -22,8 +22,6 @@ It is a spaceship that shoots a group of Aliens slowly moving towards it. The Al
 * Aliens speed up as they move down the screen (Completed)
 * Aliens shoot back at the ship (DNF)
 
-## How is it Implemented 
-We commented a lot of the code in order to help explain what sections do what. All of the inputs, outputs, wires, and regs have comments saying what their purpose are.
 
 ##The Game
 We created a modified version of space invaders. The "Aliens" are different sized blocks, but still move in unison. There are 15 aliens, the closer ones are bigger than the ones in the back. Every time they move down a row they increase in speed, making it more difficult. The spaceship is on the bottom and can only shoot one bullet at a time. Once the bullet hits an alien or reaches the top, you can shoot again. If you are able to kill all of the aliens in time then a blue 'W' appears on the screen. If you are not able to then a red 'L' appears on the screen. At this point you have to hit the button in order to reset the game and start over again. It was much more difficult to create the game (implementing the VGA and keyboard), so we were not able to add all of the extras that we wanted, but we did successfully create the game. Breaking the game up into little sections and working on it piece by piece and then combining it into one was very helpful towards our success. 
@@ -33,6 +31,8 @@ We created a modified version of space invaders. The "Aliens" are different size
 * Spacebar: Shoot bullet
 * Button: Reset game
 
+## How is it Implemented 
+We commented a lot of the code in order to help explain what sections do what. All of the inputs, outputs, wires, and regs have comments saying what their purpose are.
 
 ###Citations
 * We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
