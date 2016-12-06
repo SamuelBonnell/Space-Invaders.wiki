@@ -23,7 +23,9 @@ It is a spaceship that shoots a group of Aliens slowly moving towards it. The Al
 * Aliens shoot back at the ship (DNF)
 
 ## How is it Implemented 
-We commented a lot of the code in order to help explain what sections do what. 
+We commented a lot of the code in order to help explain what sections do what. All of the inputs, outputs, wires, and regs have comments saying what their purpose are.
+
+ 
 
 ## Problems
 We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA cable were new to us, and we had never worked with them before. Also creating interaction between two different objects was challenging.
