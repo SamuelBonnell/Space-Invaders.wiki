@@ -34,7 +34,7 @@ We created a modified version of space invaders. The "Aliens" are different size
 ## How is it Implemented 
 We used combinational and sequential code, multiple modules, verilog for the VGA, verilog for the keyboard, and finite state machines to create this game. A FPGA board, a PS/2 keyboard, a monitor, and a VGA cord are required to play this game. We commented all of the code in order to help explain what sections do what. All of the inputs, outputs, wires, and regs have comments saying what their purpose is. Throughout all of the code there are comments saying what the always blocks do, what is being assigned to what, and basically a step by step walkthrough of what is happening. Just follow the comments in order to understand what is happening. An understanding of the VGA and Keyboard could be helpful, both of which can be learned in the citations below.
 ###Citations
-* We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game.
+* We used this website as a guide to creating the format of the game. We reverse-engineered the code for the VGA in order to understand it and implement it for our game. We structured most of our game off of the code and methods we learned from this website.
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/ 
 
 * We used this to learn about using the keyboard and the VGA.
