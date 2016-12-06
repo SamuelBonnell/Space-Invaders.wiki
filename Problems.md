@@ -1,6 +1,6 @@
-## Challenges of creating the Game
-We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA cable were new to us, and we had never worked with them before. Also creating interaction between two different objects was challenging.
+We struggled implementing both of the peripherals The PS/2 Keyboard and the VGA cable were new to us, and we had never worked with them before. These were the biggest difficulty in creating the game and were the only things that truly caused us problems
 
+## Challenges of Creating the Game
 * The Keyboard was much easier because we simply had to figure out the variables for every key, which we found online. After that we simply implemented it using Verilog. Another challenge along with this is that once a key is pushed the input stays active. We were able to figure out how to have the ship only move whenever the button was being pushed, by simply changing the code slightly, but in a way we did not expect.
 
 * Using the VGA cord to connect the DE2 board to a monitor was much more difficult. First we had to understand how a VGA worked, then we had to understand how things are drawn on the monitor. Once we understood how the pixels on the monitor were counted and drawn we were better able to reverse-engineer the code we found online. This code gave a basis that we could change and grow in order to create what we wanted on the screen.
