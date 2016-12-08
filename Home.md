@@ -42,3 +42,5 @@ http://www.eecg.toronto.edu/~jayar/ece241_08F/AudioVideoCores/ps2/ps2.html
 
 * A description of the VGA and how it can be used to create a game and write images on the monitor.
 http://fpga4fun.com/PongGame.html  
+
+* Used some of Isaac's code as a base to fix a glitch we had with our keyboard. Our code would sometimes become out of sync with the FPGA's clock, so it would stop working. We used his code to fix this issue.
