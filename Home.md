@@ -1,4 +1,4 @@
-Welcome to the Space-Invaders wiki created by Sam Bonnell and Sean Malloy
+Welcome to the Space-Invaders wiki created by Sam Bonnell and Sean Malloy.
 
 #Space Invaders 
 ## What is it?
